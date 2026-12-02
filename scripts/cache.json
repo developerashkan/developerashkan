@@ -53,7 +53,7 @@
     "generative_shader_ui": {
       "description": "GPU shader widgets: auto skeleton loader, liquid glass, particles, Siri orb and waves, neon buttons, ripples, reveal transitions. No GLSL needed.",
       "discovered": false,
-      "dl30": 253,
+      "dl30": 256,
       "likes": 2,
       "max_points": 160,
       "points": 150,
@@ -63,7 +63,7 @@
     "ollama_easy": {
       "description": "Complete Ollama client for Dart and Flutter: streaming chat, tool-calling loops, structured outputs, thinking, vision, embeddings, model management, cancel tokens, retries.",
       "discovered": false,
-      "dl30": 125,
+      "dl30": 126,
       "likes": 1,
       "max_points": 160,
       "points": 160,
@@ -73,7 +73,7 @@
     "performance_list_view": {
       "description": "Fast Flutter list, grid and masonry with pagination that never gets stuck, pull-to-refresh, sticky headers, skeletons, scroll-to-index and an AI chat streaming view.",
       "discovered": false,
-      "dl30": 134,
+      "dl30": 135,
       "likes": 3,
       "max_points": 160,
       "points": 150,
@@ -83,7 +83,7 @@
     "rehoboam_neural_ui": {
       "description": "AI-native Flutter UI. Liquid-glass orb, voice and chat widgets, the Rehoboam HUD and 3D globe, plus an agent for Claude, Gemini, OpenAI, Genkit and any LLM.",
       "discovered": false,
-      "dl30": 194,
+      "dl30": 198,
       "likes": 2,
       "max_points": 160,
       "points": 150,
@@ -93,7 +93,7 @@
     "smart_progress_circle": {
       "description": "SmartProgressCircle is a customizable Flutter widget for displaying dynamic circular progress. Ideal for real-time updates in apps like fitness trackers and dashboards.",
       "discovered": false,
-      "dl30": 36,
+      "dl30": 35,
       "likes": 3,
       "max_points": 160,
       "points": 120,
@@ -103,7 +103,7 @@
     "smart_refresh_token": {
       "description": "Race-free automatic access/refresh token handling for Dio. Single-flight refresh, request replay, proactive JWT expiry refresh, logout-safe, and pluggable secure storage on every platform.",
       "discovered": false,
-      "dl30": 155,
+      "dl30": 154,
       "likes": 2,
       "max_points": 160,
       "points": 150,
@@ -120,7 +120,7 @@
       "forks": 0,
       "language": "Dart",
       "pushed_at": "2026-07-05T09:13:49Z",
-      "stars": 6
+      "stars": 5
     },
     "DALL-E-Flutter": {
       "archived": false,
@@ -130,7 +130,17 @@
       "forks": 0,
       "language": "Dart",
       "pushed_at": "2026-07-05T09:20:34Z",
-      "stars": 6
+      "stars": 5
+    },
+    "DontBlink": {
+      "archived": false,
+      "created_at": "2026-12-01T07:51:16Z",
+      "description": "",
+      "fork": false,
+      "forks": 0,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-01T09:02:21Z",
+      "stars": 0
     },
     "Gantt-Chart-Generator": {
       "archived": false,
@@ -140,7 +150,7 @@
       "forks": 0,
       "language": "Python",
       "pushed_at": "2026-01-31T09:30:03Z",
-      "stars": 4
+      "stars": 3
     },
     "JobGrabberAgent": {
       "archived": false,
@@ -160,7 +170,7 @@
       "forks": 0,
       "language": "Python",
       "pushed_at": "2026-01-31T15:51:47Z",
-      "stars": 5
+      "stars": 4
     },
     "LocalForge": {
       "archived": false,
@@ -240,7 +250,7 @@
       "forks": 0,
       "language": "Dart",
       "pushed_at": "2026-11-10T18:46:28Z",
-      "stars": 7
+      "stars": 6
     },
     "ashkan-portfolio": {
       "archived": false,
@@ -280,7 +290,7 @@
       "forks": 0,
       "language": null,
       "pushed_at": "2025-10-30T09:12:23Z",
-      "stars": 3
+      "stars": 2
     },
     "azure_speech_recognition_services": {
       "archived": false,
@@ -290,7 +300,7 @@
       "forks": 0,
       "language": "Dart",
       "pushed_at": "2026-11-10T23:16:01Z",
-      "stars": 4
+      "stars": 3
     },
     "bmi_calculator": {
       "archived": false,
@@ -310,7 +320,7 @@
       "forks": 0,
       "language": "Dart",
       "pushed_at": "2026-11-10T19:52:27Z",
-      "stars": 9
+      "stars": 8
     },
     "crypto_analysis_agent": {
       "archived": false,
@@ -320,7 +330,7 @@
       "forks": 0,
       "language": "Python",
       "pushed_at": "2025-12-23T17:10:44Z",
-      "stars": 4
+      "stars": 3
     },
     "deepdata": {
       "archived": false,
@@ -349,7 +359,7 @@
       "fork": false,
       "forks": 0,
       "language": "Python",
-      "pushed_at": "2026-11-30T13:54:04Z",
+      "pushed_at": "2026-12-01T05:51:55Z",
       "stars": 1
     },
     "device_finder": {
@@ -360,7 +370,7 @@
       "forks": 0,
       "language": "Dart",
       "pushed_at": "2026-11-09T21:25:48Z",
-      "stars": 5
+      "stars": 4
     },
     "divar": {
       "archived": false,
@@ -390,7 +400,7 @@
       "forks": 0,
       "language": "Python",
       "pushed_at": "2026-07-04T09:22:03Z",
-      "stars": 3
+      "stars": 2
     },
     "generative_shader_ui": {
       "archived": false,
@@ -410,7 +420,7 @@
       "forks": 2,
       "language": "Dart",
       "pushed_at": "2025-12-27T10:28:23Z",
-      "stars": 5
+      "stars": 4
     },
     "gzip_chat": {
       "archived": false,
@@ -420,7 +430,7 @@
       "forks": 0,
       "language": "Dart",
       "pushed_at": "2026-07-01T17:59:56Z",
-      "stars": 3
+      "stars": 2
     },
     "insight_radar": {
       "archived": false,
@@ -440,7 +450,7 @@
       "forks": 0,
       "language": "Dart",
       "pushed_at": "2026-06-28T19:52:51Z",
-      "stars": 3
+      "stars": 2
     },
     "ollama_easy": {
       "archived": false,
@@ -450,7 +460,7 @@
       "forks": 0,
       "language": "Dart",
       "pushed_at": "2026-11-10T22:01:13Z",
-      "stars": 3
+      "stars": 2
     },
     "ollama_flutter": {
       "archived": false,
@@ -460,7 +470,7 @@
       "forks": 1,
       "language": "Dart",
       "pushed_at": "2026-01-26T07:06:45Z",
-      "stars": 5
+      "stars": 4
     },
     "packages": {
       "archived": false,
@@ -480,7 +490,7 @@
       "forks": 0,
       "language": "Dart",
       "pushed_at": "2026-11-10T22:04:32Z",
-      "stars": 5
+      "stars": 4
     },
     "portfolio": {
       "archived": false,
@@ -500,7 +510,7 @@
       "forks": 0,
       "language": "Dart",
       "pushed_at": "2026-11-10T21:52:10Z",
-      "stars": 3
+      "stars": 2
     },
     "rtl-lite-cv": {
       "archived": false,
@@ -520,7 +530,7 @@
       "forks": 0,
       "language": "Dart",
       "pushed_at": "2026-07-01T19:04:31Z",
-      "stars": 4
+      "stars": 3
     },
     "smart_refresh_token": {
       "archived": false,
@@ -530,7 +540,7 @@
       "forks": 0,
       "language": "Dart",
       "pushed_at": "2026-11-10T17:23:23Z",
-      "stars": 5
+      "stars": 4
     },
     "smart_support_agent": {
       "archived": false,
@@ -550,7 +560,7 @@
       "forks": 0,
       "language": "Python",
       "pushed_at": "2025-12-28T07:36:35Z",
-      "stars": 4
+      "stars": 3
     },
     "telegram-translator-bot": {
       "archived": false,
@@ -560,7 +570,7 @@
       "forks": 0,
       "language": "Python",
       "pushed_at": "2025-12-28T07:30:29Z",
-      "stars": 4
+      "stars": 3
     },
     "world_lens": {
       "archived": false,
@@ -570,12 +580,12 @@
       "forks": 0,
       "language": "Dart",
       "pushed_at": "2026-07-27T20:56:52Z",
-      "stars": 3
+      "stars": 2
     }
   },
   "user": {
     "created_at": "2020-11-06T05:30:19Z",
-    "followers": 31,
-    "public_repos": 46
+    "followers": 30,
+    "public_repos": 47
   }
 }
