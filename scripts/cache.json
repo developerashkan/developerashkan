@@ -13,7 +13,7 @@
     "app_bar_search": {
       "description": "A beautiful Flutter app bar with built-in search: six modern designs (pill, glass, gradient, floating, spotlight), ten animations, keyboard shortcuts, RTL, responsive and accessible.",
       "discovered": false,
-      "dl30": 288,
+      "dl30": 311,
       "likes": 4,
       "max_points": 160,
       "points": 140,
@@ -23,7 +23,7 @@
     "azure_speech_recognition_services": {
       "description": "Azure AI Speech speech-to-text for Flutter: streaming partial and final results, continuous recognition, language auto-detect, phrase lists, word timestamps, diarization, pronunciation assessment and token auth. Android, iOS and web.",
       "discovered": false,
-      "dl30": 291,
+      "dl30": 311,
       "likes": 1,
       "max_points": 160,
       "points": 140,
@@ -33,17 +33,27 @@
     "car_license_plate": {
       "description": "Realistic, scalable licence plate widgets and validators for 20 countries: Iran, EU, UK, USA, Japan, China, India, Brazil and more.",
       "discovered": false,
-      "dl30": 259,
+      "dl30": 285,
       "likes": 7,
       "max_points": 160,
       "points": 150,
       "published": "2026-11-10T19:54:58.051981Z",
       "version": "2.0.1"
     },
+    "crawlable": {
+      "description": "Make Flutter web apps readable by Google, social link previews and AI crawlers. Prerenders every route to real semantic HTML from your app's own semantics tree, with meta tags, Open Graph, JSON-LD and a sitemap.",
+      "discovered": true,
+      "dl30": 0,
+      "likes": 0,
+      "max_points": 160,
+      "points": 150,
+      "published": "2026-12-08T13:15:10.174736Z",
+      "version": "0.1.0"
+    },
     "device_finder": {
       "description": "Offline Bluetooth device finding for Flutter: a pure-Dart Kalman-filtered RSSI engine with per-observer trilateration, plus a holographic, orbitable 3D radar widget. Pair with device_finder_ble for capture.",
       "discovered": false,
-      "dl30": 240,
+      "dl30": 250,
       "likes": 1,
       "max_points": 160,
       "points": 140,
@@ -53,7 +63,7 @@
     "generative_shader_ui": {
       "description": "GPU shader widgets: auto skeleton loader, liquid glass, particles, Siri orb and waves, neon buttons, ripples, reveal transitions. No GLSL needed.",
       "discovered": false,
-      "dl30": 271,
+      "dl30": 278,
       "likes": 2,
       "max_points": 160,
       "points": 150,
@@ -63,7 +73,7 @@
     "ollama_easy": {
       "description": "Complete Ollama client for Dart and Flutter: streaming chat, tool-calling loops, structured outputs, thinking, vision, embeddings, model management, cancel tokens, retries.",
       "discovered": false,
-      "dl30": 139,
+      "dl30": 146,
       "likes": 1,
       "max_points": 160,
       "points": 160,
@@ -83,7 +93,7 @@
     "rehoboam_neural_ui": {
       "description": "AI-native Flutter UI. Liquid-glass orb, voice and chat widgets, the Rehoboam HUD and 3D globe, plus an agent for Claude, Gemini, OpenAI, Genkit and any LLM.",
       "discovered": false,
-      "dl30": 228,
+      "dl30": 236,
       "likes": 3,
       "max_points": 160,
       "points": 150,
@@ -93,7 +103,7 @@
     "smart_progress_circle": {
       "description": "SmartProgressCircle is a customizable Flutter widget for displaying dynamic circular progress. Ideal for real-time updates in apps like fitness trackers and dashboards.",
       "discovered": false,
-      "dl30": 51,
+      "dl30": 62,
       "likes": 3,
       "max_points": 160,
       "points": 120,
@@ -103,7 +113,7 @@
     "smart_refresh_token": {
       "description": "Race-free automatic access/refresh token handling for Dio. Single-flight refresh, request replay, proactive JWT expiry refresh, logout-safe, and pluggable secure storage on every platform.",
       "discovered": false,
-      "dl30": 163,
+      "dl30": 173,
       "likes": 2,
       "max_points": 160,
       "points": 150,
@@ -145,7 +155,7 @@
     "JobGrabberAgent": {
       "archived": false,
       "created_at": "2026-01-07T09:55:17Z",
-      "description": "Ai agent Grab the jobs based on user requests",
+      "description": "AI agent that finds job listings matching a natural-language request.",
       "fork": false,
       "forks": 0,
       "language": "TypeScript",
@@ -155,7 +165,7 @@
     "Local-LLM-Powered-Subtitle-Translator": {
       "archived": false,
       "created_at": "2026-01-31T15:38:29Z",
-      "description": "SubLingo is a robust, local LLM-powered tool designed to translate subtitle files (`.srt`) while maintaining strict formatting. By leveraging Ollama, it ensures your data stays private, secure, and runs entirely on your local machine.",
+      "description": "SubLingo: translates .srt subtitles with local LLMs via Ollama while keeping timing and formatting intact.",
       "fork": false,
       "forks": 0,
       "language": "Python",
@@ -165,7 +175,7 @@
     "LocalForge": {
       "archived": false,
       "created_at": "2026-02-06T17:47:57Z",
-      "description": " A complete offline AI development IDE",
+      "description": "Offline-first AI coding environment prototype: FastAPI backend, SQLite vector search and local LLMs via Ollama.",
       "fork": false,
       "forks": 0,
       "language": "Python",
@@ -192,10 +202,20 @@
       "pushed_at": "2026-02-10T16:11:49Z",
       "stars": 2
     },
+    "Puffkin": {
+      "archived": false,
+      "created_at": "2026-11-30T16:17:22Z",
+      "description": "Offline, hand-tracked 3D toy: point at a real object on camera and blow life into it. Runs fully in the browser with on-device models.",
+      "fork": false,
+      "forks": 0,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-08T09:17:15Z",
+      "stars": 1
+    },
     "YoutubeThumbResizer": {
       "archived": false,
       "created_at": "2026-02-11T16:48:56Z",
-      "description": "",
+      "description": "Desktop tool to prepare YouTube thumbnails at 1280x720 (16:9). Python, Tkinter and Pillow.",
       "fork": false,
       "forks": 0,
       "language": "Python",
@@ -215,7 +235,7 @@
     "agentkit": {
       "archived": false,
       "created_at": "2026-02-05T20:13:19Z",
-      "description": "\u201cPython-AI-Agent-Toolkit \u2014 A high-performance, modular toolkit for building, testing, and deploying Python AI agents with extensible plug-in support, real-time analytics, and Claude-style skill orchestration.\u201d",
+      "description": "Modular Python toolkit to build, test and deploy AI agents with plug-ins and skill orchestration.",
       "fork": false,
       "forks": 0,
       "language": "Python",
@@ -235,7 +255,7 @@
     "app_bar_search": {
       "archived": false,
       "created_at": "2022-11-22T09:24:09Z",
-      "description": "Create flutter package for searchable appbar. Also available in pub.dev",
+      "description": "Drop-in Flutter AppBar with integrated search and smooth animations.",
       "fork": false,
       "forks": 0,
       "language": "Dart",
@@ -245,17 +265,17 @@
     "ashkan-portfolio": {
       "archived": false,
       "created_at": "2026-08-21T13:45:11Z",
-      "description": "",
+      "description": "Cinematic, scroll-driven 3D portfolio (Three.js / WebGL).",
       "fork": false,
       "forks": 0,
       "language": "JavaScript",
-      "pushed_at": "2026-09-03T20:35:45Z",
+      "pushed_at": "2026-12-08T13:52:51Z",
       "stars": 0
     },
     "ashkan_bahmani_cv": {
       "archived": false,
       "created_at": "2024-01-16T22:09:34Z",
-      "description": "",
+      "description": "CV built with Flutter web.",
       "fork": false,
       "forks": 0,
       "language": "JavaScript",
@@ -285,7 +305,7 @@
     "azure_speech_recognition_services": {
       "archived": false,
       "created_at": "2026-02-23T14:48:42Z",
-      "description": "A Flutter integration for Microsoft Azure\u2019s speech-to-text recognition service.",
+      "description": "Azure speech-to-text for Flutter: streaming results, automatic language detection and diarization on Android, iOS and web.",
       "fork": false,
       "forks": 0,
       "language": "Dart",
@@ -295,7 +315,7 @@
     "bmi_calculator": {
       "archived": false,
       "created_at": "2023-04-13T23:11:54Z",
-      "description": "",
+      "description": "Simple BMI calculator web app.",
       "fork": false,
       "forks": 0,
       "language": "JavaScript",
@@ -305,17 +325,27 @@
     "car_license_plate": {
       "archived": false,
       "created_at": "2023-10-07T08:55:53Z",
-      "description": "Vehicle License Plates",
+      "description": "Iranian vehicle license plates as precise, region-aware vector widgets for Flutter.",
       "fork": false,
       "forks": 0,
       "language": "Dart",
       "pushed_at": "2026-11-10T19:52:27Z",
       "stars": 8
     },
+    "crawlable": {
+      "archived": false,
+      "created_at": "2026-12-08T11:23:54Z",
+      "description": "Make Flutter web apps readable by Google, link previews and AI crawlers. Prerenders every route to semantic HTML.",
+      "fork": false,
+      "forks": 0,
+      "language": "Dart",
+      "pushed_at": "2026-12-08T11:41:23Z",
+      "stars": 1
+    },
     "crypto_analysis_agent": {
       "archived": false,
       "created_at": "2025-12-22T14:12:40Z",
-      "description": "",
+      "description": "Experimental CLI agent that summarises crypto market data with an LLM into JSON/CSV reports. For research only, not financial advice.",
       "fork": false,
       "forks": 0,
       "language": "Python",
@@ -335,7 +365,7 @@
     "deepdataco": {
       "archived": false,
       "created_at": "2026-08-21T16:03:36Z",
-      "description": "",
+      "description": "Deep Data: cinematic Three.js / WebGL landing page about on-device and edge AI.",
       "fork": false,
       "forks": 0,
       "language": "JavaScript",
@@ -349,7 +379,7 @@
       "fork": false,
       "forks": 0,
       "language": "Python",
-      "pushed_at": "2026-12-07T13:42:22Z",
+      "pushed_at": "2026-12-08T04:27:56Z",
       "stars": 1
     },
     "device_finder": {
@@ -365,7 +395,7 @@
     "divar": {
       "archived": false,
       "created_at": "2026-11-04T22:32:55Z",
-      "description": "",
+      "description": "Raste: Persian classifieds marketplace with OTP sign-in, buyer-seller chat, moderation and FTS5 search. FastAPI + SQLite, no-build RTL web app.",
       "fork": false,
       "forks": 0,
       "language": "Python",
@@ -375,7 +405,7 @@
     "english_teacher_agent": {
       "archived": false,
       "created_at": "2025-12-27T20:49:30Z",
-      "description": "AI voice agent that teach english",
+      "description": "AI voice agent that helps you practise and learn English.",
       "fork": false,
       "forks": 0,
       "language": "TypeScript",
@@ -385,7 +415,7 @@
     "esp32-weather-station": {
       "archived": false,
       "created_at": "2026-07-04T09:21:54Z",
-      "description": "",
+      "description": "MicroPython ESP32 weather station: DHT11 readings on a 16x2 I2C LCD, CSV logging and a live web dashboard with a JSON endpoint.",
       "fork": false,
       "forks": 0,
       "language": "Python",
@@ -395,7 +425,7 @@
     "generative_shader_ui": {
       "archived": false,
       "created_at": "2026-11-08T16:16:45Z",
-      "description": "",
+      "description": "Drop-in GPU fragment-shader widgets for Flutter: self-building skeleton loaders, liquid glass, Siri-style orbs, particles, neon buttons and reveal transitions.",
       "fork": false,
       "forks": 0,
       "language": "Dart",
@@ -405,7 +435,7 @@
     "genui_gemini": {
       "archived": false,
       "created_at": "2025-12-26T20:51:16Z",
-      "description": "genui_gemini project with dynamic AI-driven UI using Flutter and Google Gemini",
+      "description": "Dynamic AI-generated UI in Flutter, driven by Google Gemini.",
       "fork": false,
       "forks": 2,
       "language": "Dart",
@@ -445,7 +475,7 @@
     "ollama_easy": {
       "archived": false,
       "created_at": "2026-06-26T04:35:48Z",
-      "description": "one-line ask(), streaming askStream(), typed chat messages, askJson(), embeddings, model listing, ensureModel(), pull progress, version/running checks, local and cloud constructors.",
+      "description": "Simple Dart/Flutter client for local Ollama models: one-line ask(), streaming askStream(), typed chat messages, askJson() and embeddings.",
       "fork": false,
       "forks": 0,
       "language": "Dart",
@@ -475,7 +505,7 @@
     "performance_list_view": {
       "archived": false,
       "created_at": "2026-01-02T18:51:28Z",
-      "description": "A production-ready Flutter list wrapper. Features built-in pagination, pull-to-refresh, error states, grid support, and aggressive image memory caching. Supports Slivers.",
+      "description": "Fast Flutter lists, grids and masonry with pagination that never gets stuck, plus a ready-made AI chat view.",
       "fork": false,
       "forks": 0,
       "language": "Dart",
@@ -492,6 +522,16 @@
       "pushed_at": "2026-09-04T15:42:17Z",
       "stars": 0
     },
+    "prophecy": {
+      "archived": false,
+      "created_at": "2026-11-17T21:50:49Z",
+      "description": "Speculative voice agent: starts thinking before you finish talking, goes silent within ~75 ms when interrupted, and speaks Persian. Local STT, LLM and TTS.",
+      "fork": false,
+      "forks": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-08T09:17:10Z",
+      "stars": 1
+    },
     "rehoboam_neural_ui": {
       "archived": false,
       "created_at": "2026-08-14T12:07:00Z",
@@ -505,7 +545,7 @@
     "rtl-lite-cv": {
       "archived": false,
       "created_at": "2026-01-01T17:33:07Z",
-      "description": "",
+      "description": "Lightweight right-to-left CV template in Typst.",
       "fork": false,
       "forks": 0,
       "language": "Typst",
@@ -515,7 +555,7 @@
     "smart_progress_circle": {
       "archived": false,
       "created_at": "2024-10-23T14:03:09Z",
-      "description": "The Circular Progress Bar Flutter Plugin is a customizable widget that displays a circular progress indicator with interactive features.",
+      "description": "Customisable, gesture-driven circular progress widget for Flutter.",
       "fork": false,
       "forks": 0,
       "language": "Dart",
@@ -525,7 +565,7 @@
     "smart_refresh_token": {
       "archived": false,
       "created_at": "2025-10-08T09:56:07Z",
-      "description": "A smart Flutter package for automatic Dio tokenrefresh handling. This package simplifies managing access and refresh tokens in your Flutter apps and automatically retries failed requests after refreshing tokens.",
+      "description": "Race-free Dio token refresh for Flutter: single-flight refresh, request replay and proactive JWT refresh.",
       "fork": false,
       "forks": 0,
       "language": "Dart",
@@ -545,7 +585,7 @@
     "telegram-summarizer-bot": {
       "archived": false,
       "created_at": "2025-12-17T13:56:24Z",
-      "description": "",
+      "description": "Telegram bot that summarises group chats in informal Persian using Azure OpenAI.",
       "fork": false,
       "forks": 0,
       "language": "Python",
@@ -555,7 +595,7 @@
     "telegram-translator-bot": {
       "archived": false,
       "created_at": "2025-12-17T13:40:39Z",
-      "description": "",
+      "description": "Telegram bot that translates English into natural, informal Persian using Azure OpenAI.",
       "fork": false,
       "forks": 0,
       "language": "Python",
@@ -576,6 +616,6 @@
   "user": {
     "created_at": "2020-11-06T05:30:19Z",
     "followers": 29,
-    "public_repos": 46
+    "public_repos": 49
   }
 }
