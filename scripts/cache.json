@@ -5,6 +5,7 @@
     "ai_credit_card",
     "genui_gemini",
     "gzip_chat",
+    "keyboard_locale",
     "offline-ai-with-smollm2",
     "ollama_flutter",
     "world_lens"
@@ -73,7 +74,7 @@
     "ollama_easy": {
       "description": "Complete Ollama client for Dart and Flutter: streaming chat, tool-calling loops, structured outputs, thinking, vision, embeddings, model management, cancel tokens, retries.",
       "discovered": false,
-      "dl30": 146,
+      "dl30": 149,
       "likes": 1,
       "max_points": 160,
       "points": 160,
@@ -113,7 +114,7 @@
     "smart_refresh_token": {
       "description": "Race-free automatic access/refresh token handling for Dio. Single-flight refresh, request replay, proactive JWT expiry refresh, logout-safe, and pluggable secure storage on every platform.",
       "discovered": false,
-      "dl30": 173,
+      "dl30": 179,
       "likes": 2,
       "max_points": 160,
       "points": 150,
@@ -379,7 +380,7 @@
       "fork": false,
       "forks": 0,
       "language": "Python",
-      "pushed_at": "2026-12-08T04:27:56Z",
+      "pushed_at": "2026-12-08T18:40:37Z",
       "stars": 1
     },
     "device_finder": {
@@ -422,6 +423,16 @@
       "pushed_at": "2026-07-04T09:22:03Z",
       "stars": 2
     },
+    "foreground_task_everywhere": {
+      "archived": false,
+      "created_at": "2026-12-08T20:58:20Z",
+      "description": "flutter_foreground_task on Android, iOS, Windows, macOS and Linux: keep a TaskHandler running after the window closes, with a tray / menu bar icon.",
+      "fork": false,
+      "forks": 0,
+      "language": "C++",
+      "pushed_at": "2026-12-08T22:59:02Z",
+      "stars": 0
+    },
     "generative_shader_ui": {
       "archived": false,
       "created_at": "2026-11-08T16:16:45Z",
@@ -461,6 +472,16 @@
       "language": "TypeScript",
       "pushed_at": "2025-12-29T13:54:33Z",
       "stars": 2
+    },
+    "keyboard_locale": {
+      "archived": false,
+      "created_at": "2026-12-08T23:31:17Z",
+      "description": "Read, watch and switch the keyboard language in Flutter. Give each text field its own keyboard language on Android, iOS, Windows, macOS and Linux.",
+      "fork": false,
+      "forks": 0,
+      "language": "Dart",
+      "pushed_at": "2026-12-09T00:17:42Z",
+      "stars": 0
     },
     "offline-ai-with-smollm2": {
       "archived": false,
@@ -616,6 +637,6 @@
   "user": {
     "created_at": "2020-11-06T05:30:19Z",
     "followers": 29,
-    "public_repos": 49
+    "public_repos": 51
   }
 }
