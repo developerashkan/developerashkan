@@ -7,7 +7,7 @@
 <br>
 
 <a href="mailto:ashkanbhmn@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-ashkanbhmn%40gmail.com-22d3ee?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117"></a>
-<!-- auto:pub-badge --><a href="#packages"><img alt="pub.dev" src="https://img.shields.io/badge/pub.dev-11_Flutter_packages-0175c2?style=flat-square&logo=dart&logoColor=white&labelColor=0d1117"></a><!-- /auto:pub-badge -->
+<!-- auto:pub-badge --><a href="#packages"><img alt="pub.dev" src="https://img.shields.io/badge/pub.dev-13_Flutter_packages-0175c2?style=flat-square&logo=dart&logoColor=white&labelColor=0d1117"></a><!-- /auto:pub-badge -->
 <a href="https://github.com/developerashkan?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/developerashkan?style=flat-square&logo=github&label=followers&color=a78bfa&labelColor=0d1117"></a>
 <a href="https://github.com/ashkanvit"><img alt="Secondary account" src="https://img.shields.io/badge/also-@ashkanvit-f472b6?style=flat-square&logo=github&logoColor=white&labelColor=0d1117"></a>
 
@@ -51,7 +51,7 @@ These days I work where mobile meets AI: **models that run on the device**, **ag
 </div>
 
 <details>
-<!-- auto:more-packages-summary --><summary><b>+ 5 more packages</b></summary><!-- /auto:more-packages-summary -->
+<!-- auto:more-packages-summary --><summary><b>+ 7 more packages</b></summary><!-- /auto:more-packages-summary -->
 <br>
 <!-- auto:more-packages -->
 
@@ -62,6 +62,8 @@ These days I work where mobile meets AI: **models that run on the device**, **ag
 | [`azure_speech_recognition_services`](https://pub.dev/packages/azure_speech_recognition_services) | Azure speech-to-text: streaming results, auto language detect, diarization | ![version](https://img.shields.io/pub/v/azure_speech_recognition_services?style=flat-square&label=&color=22d3ee&labelColor=0d1117) ![points](https://img.shields.io/pub/points/azure_speech_recognition_services?style=flat-square&label=pts&color=a78bfa&labelColor=0d1117) |
 | [`smart_progress_circle`](https://pub.dev/packages/smart_progress_circle) | Customisable, gesture-driven circular progress | ![version](https://img.shields.io/pub/v/smart_progress_circle?style=flat-square&label=&color=22d3ee&labelColor=0d1117) ![points](https://img.shields.io/pub/points/smart_progress_circle?style=flat-square&label=pts&color=a78bfa&labelColor=0d1117) |
 | [`crawlable`](https://pub.dev/packages/crawlable) | Make Flutter web apps readable by Google, social link previews and AI crawlers. Prerender… | ![version](https://img.shields.io/pub/v/crawlable?style=flat-square&label=&color=22d3ee&labelColor=0d1117) ![points](https://img.shields.io/pub/points/crawlable?style=flat-square&label=pts&color=a78bfa&labelColor=0d1117) |
+| [`foreground_task_everywhere`](https://pub.dev/packages/foreground_task_everywhere) | One foreground task API for Android, iOS, Windows, macOS and Linux. The flutter_foregroun… | ![version](https://img.shields.io/pub/v/foreground_task_everywhere?style=flat-square&label=&color=22d3ee&labelColor=0d1117) ![points](https://img.shields.io/pub/points/foreground_task_everywhere?style=flat-square&label=pts&color=a78bfa&labelColor=0d1117) |
+| [`keyboard_locale`](https://pub.dev/packages/keyboard_locale) | Read, watch and switch the keyboard (input) language from Flutter. Give each text field i… | ![version](https://img.shields.io/pub/v/keyboard_locale?style=flat-square&label=&color=22d3ee&labelColor=0d1117) ![points](https://img.shields.io/pub/points/keyboard_locale?style=flat-square&label=pts&color=a78bfa&labelColor=0d1117) |
 
 <!-- /auto:more-packages -->
 </details>

@@ -5,7 +5,6 @@
     "ai_credit_card",
     "genui_gemini",
     "gzip_chat",
-    "keyboard_locale",
     "offline-ai-with-smollm2",
     "ollama_flutter",
     "world_lens"
@@ -14,7 +13,7 @@
     "app_bar_search": {
       "description": "A beautiful Flutter app bar with built-in search: six modern designs (pill, glass, gradient, floating, spotlight), ten animations, keyboard shortcuts, RTL, responsive and accessible.",
       "discovered": false,
-      "dl30": 311,
+      "dl30": 327,
       "likes": 4,
       "max_points": 160,
       "points": 140,
@@ -24,7 +23,7 @@
     "azure_speech_recognition_services": {
       "description": "Azure AI Speech speech-to-text for Flutter: streaming partial and final results, continuous recognition, language auto-detect, phrase lists, word timestamps, diarization, pronunciation assessment and token auth. Android, iOS and web.",
       "discovered": false,
-      "dl30": 311,
+      "dl30": 321,
       "likes": 1,
       "max_points": 160,
       "points": 140,
@@ -34,7 +33,7 @@
     "car_license_plate": {
       "description": "Realistic, scalable licence plate widgets and validators for 20 countries: Iran, EU, UK, USA, Japan, China, India, Brazil and more.",
       "discovered": false,
-      "dl30": 285,
+      "dl30": 300,
       "likes": 7,
       "max_points": 160,
       "points": 150,
@@ -45,7 +44,7 @@
       "description": "Make Flutter web apps readable by Google, social link previews and AI crawlers. Prerenders every route to real semantic HTML from your app's own semantics tree, with meta tags, Open Graph, JSON-LD and a sitemap.",
       "discovered": true,
       "dl30": 0,
-      "likes": 0,
+      "likes": 1,
       "max_points": 160,
       "points": 150,
       "published": "2026-12-08T13:15:10.174736Z",
@@ -54,22 +53,42 @@
     "device_finder": {
       "description": "Offline Bluetooth device finding for Flutter: a pure-Dart Kalman-filtered RSSI engine with per-observer trilateration, plus a holographic, orbitable 3D radar widget. Pair with device_finder_ble for capture.",
       "discovered": false,
-      "dl30": 250,
+      "dl30": 263,
       "likes": 1,
       "max_points": 160,
       "points": 140,
       "published": "2026-11-09T21:29:29.391219Z",
       "version": "0.2.0"
     },
+    "foreground_task_everywhere": {
+      "description": "One foreground task API for Android, iOS, Windows, macOS and Linux. The flutter_foreground_task API, with its open Android bugs fixed and support for always-connected apps.",
+      "discovered": true,
+      "dl30": 0,
+      "likes": 2,
+      "max_points": 160,
+      "points": 160,
+      "published": "2026-12-09T15:39:23.175931Z",
+      "version": "0.2.0"
+    },
     "generative_shader_ui": {
       "description": "GPU shader widgets: auto skeleton loader, liquid glass, particles, Siri orb and waves, neon buttons, ripples, reveal transitions. No GLSL needed.",
       "discovered": false,
-      "dl30": 278,
+      "dl30": 282,
       "likes": 2,
       "max_points": 160,
       "points": 150,
       "published": "2026-11-09T15:32:03.901979Z",
       "version": "1.1.0"
+    },
+    "keyboard_locale": {
+      "description": "Read, watch and switch the keyboard (input) language from Flutter. Give each text field its own keyboard language on Android, iOS, Windows, macOS and Linux.",
+      "discovered": true,
+      "dl30": 0,
+      "likes": 0,
+      "max_points": 160,
+      "points": 160,
+      "published": "2026-12-09T09:57:20.117146Z",
+      "version": "0.1.0"
     },
     "ollama_easy": {
       "description": "Complete Ollama client for Dart and Flutter: streaming chat, tool-calling loops, structured outputs, thinking, vision, embeddings, model management, cancel tokens, retries.",
@@ -84,7 +103,7 @@
     "performance_list_view": {
       "description": "Fast Flutter list, grid and masonry with pagination that never gets stuck, pull-to-refresh, sticky headers, skeletons, scroll-to-index and an AI chat streaming view.",
       "discovered": false,
-      "dl30": 151,
+      "dl30": 156,
       "likes": 3,
       "max_points": 160,
       "points": 150,
@@ -94,7 +113,7 @@
     "rehoboam_neural_ui": {
       "description": "AI-native Flutter UI. Liquid-glass orb, voice and chat widgets, the Rehoboam HUD and 3D globe, plus an agent for Claude, Gemini, OpenAI, Genkit and any LLM.",
       "discovered": false,
-      "dl30": 236,
+      "dl30": 249,
       "likes": 3,
       "max_points": 160,
       "points": 150,
@@ -104,7 +123,7 @@
     "smart_progress_circle": {
       "description": "SmartProgressCircle is a customizable Flutter widget for displaying dynamic circular progress. Ideal for real-time updates in apps like fitness trackers and dashboards.",
       "discovered": false,
-      "dl30": 62,
+      "dl30": 67,
       "likes": 3,
       "max_points": 160,
       "points": 120,
@@ -380,7 +399,7 @@
       "fork": false,
       "forks": 0,
       "language": "Python",
-      "pushed_at": "2026-12-08T18:40:37Z",
+      "pushed_at": "2026-12-09T05:52:46Z",
       "stars": 1
     },
     "device_finder": {
@@ -429,8 +448,8 @@
       "description": "flutter_foreground_task on Android, iOS, Windows, macOS and Linux: keep a TaskHandler running after the window closes, with a tray / menu bar icon.",
       "fork": false,
       "forks": 0,
-      "language": "C++",
-      "pushed_at": "2026-12-08T22:59:02Z",
+      "language": "Dart",
+      "pushed_at": "2026-12-09T21:07:22Z",
       "stars": 0
     },
     "generative_shader_ui": {
