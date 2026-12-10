@@ -61,14 +61,14 @@
       "version": "0.2.0"
     },
     "foreground_task_everywhere": {
-      "description": "One foreground task API for Android, iOS, Windows, macOS and Linux. The flutter_foreground_task API, with its open Android bugs fixed and support for always-connected apps.",
+      "description": "One foreground task API for Android, iOS, Windows, macOS and Linux. The flutter_foreground_task API, with its open Android, iOS and notification bugs fixed and support for always-connected apps.",
       "discovered": true,
       "dl30": 0,
       "likes": 2,
       "max_points": 160,
-      "points": 160,
-      "published": "2026-12-09T15:39:23.175931Z",
-      "version": "0.2.0"
+      "points": 150,
+      "published": "2026-12-09T21:48:20.971381Z",
+      "version": "0.3.0"
     },
     "generative_shader_ui": {
       "description": "GPU shader widgets: auto skeleton loader, liquid glass, particles, Siri orb and waves, neon buttons, ripples, reveal transitions. No GLSL needed.",
@@ -93,7 +93,7 @@
     "ollama_easy": {
       "description": "Complete Ollama client for Dart and Flutter: streaming chat, tool-calling loops, structured outputs, thinking, vision, embeddings, model management, cancel tokens, retries.",
       "discovered": false,
-      "dl30": 149,
+      "dl30": 148,
       "likes": 1,
       "max_points": 160,
       "points": 160,
@@ -103,7 +103,7 @@
     "performance_list_view": {
       "description": "Fast Flutter list, grid and masonry with pagination that never gets stuck, pull-to-refresh, sticky headers, skeletons, scroll-to-index and an AI chat streaming view.",
       "discovered": false,
-      "dl30": 156,
+      "dl30": 155,
       "likes": 3,
       "max_points": 160,
       "points": 150,
@@ -113,7 +113,7 @@
     "rehoboam_neural_ui": {
       "description": "AI-native Flutter UI. Liquid-glass orb, voice and chat widgets, the Rehoboam HUD and 3D globe, plus an agent for Claude, Gemini, OpenAI, Genkit and any LLM.",
       "discovered": false,
-      "dl30": 249,
+      "dl30": 252,
       "likes": 3,
       "max_points": 160,
       "points": 150,
@@ -123,7 +123,7 @@
     "smart_progress_circle": {
       "description": "SmartProgressCircle is a customizable Flutter widget for displaying dynamic circular progress. Ideal for real-time updates in apps like fitness trackers and dashboards.",
       "discovered": false,
-      "dl30": 67,
+      "dl30": 65,
       "likes": 3,
       "max_points": 160,
       "points": 120,
@@ -133,7 +133,7 @@
     "smart_refresh_token": {
       "description": "Race-free automatic access/refresh token handling for Dio. Single-flight refresh, request replay, proactive JWT expiry refresh, logout-safe, and pluggable secure storage on every platform.",
       "discovered": false,
-      "dl30": 179,
+      "dl30": 178,
       "likes": 2,
       "max_points": 160,
       "points": 150,
@@ -399,7 +399,7 @@
       "fork": false,
       "forks": 0,
       "language": "Python",
-      "pushed_at": "2026-12-09T05:52:46Z",
+      "pushed_at": "2026-12-09T21:15:12Z",
       "stars": 1
     },
     "device_finder": {
