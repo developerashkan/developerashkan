@@ -23,7 +23,7 @@
     "azure_speech_recognition_services": {
       "description": "Azure AI Speech speech-to-text for Flutter: streaming partial and final results, continuous recognition, language auto-detect, phrase lists, word timestamps, diarization, pronunciation assessment and token auth. Android, iOS and web.",
       "discovered": false,
-      "dl30": 319,
+      "dl30": 314,
       "likes": 1,
       "max_points": 160,
       "points": 140,
@@ -33,7 +33,7 @@
     "car_license_plate": {
       "description": "Realistic, scalable licence plate widgets and validators for 20 countries: Iran, EU, UK, USA, Japan, China, India, Brazil and more.",
       "discovered": false,
-      "dl30": 297,
+      "dl30": 298,
       "likes": 7,
       "max_points": 160,
       "points": 150,
@@ -43,7 +43,7 @@
     "crawlable": {
       "description": "Make Flutter web apps readable by Google, social link previews and AI crawlers. Prerenders every route to real semantic HTML from your app's own semantics tree, with meta tags, Open Graph, JSON-LD and a sitemap.",
       "discovered": true,
-      "dl30": 0,
+      "dl30": 114,
       "likes": 1,
       "max_points": 160,
       "points": 150,
@@ -53,7 +53,7 @@
     "device_finder": {
       "description": "Offline Bluetooth device finding for Flutter: a pure-Dart Kalman-filtered RSSI engine with per-observer trilateration, plus a holographic, orbitable 3D radar widget. Pair with device_finder_ble for capture.",
       "discovered": false,
-      "dl30": 261,
+      "dl30": 257,
       "likes": 1,
       "max_points": 160,
       "points": 140,
@@ -63,7 +63,7 @@
     "foreground_task_everywhere": {
       "description": "One foreground task API for Android, iOS, Windows, macOS and Linux. The flutter_foreground_task API, with its open Android, iOS and notification bugs fixed and support for always-connected apps.",
       "discovered": true,
-      "dl30": 0,
+      "dl30": 14,
       "likes": 2,
       "max_points": 160,
       "points": 150,
@@ -73,7 +73,7 @@
     "generative_shader_ui": {
       "description": "GPU shader widgets: auto skeleton loader, liquid glass, particles, Siri orb and waves, neon buttons, ripples, reveal transitions. No GLSL needed.",
       "discovered": false,
-      "dl30": 282,
+      "dl30": 286,
       "likes": 2,
       "max_points": 160,
       "points": 150,
@@ -84,7 +84,7 @@
       "description": "Read, watch and switch the keyboard (input) language from Flutter. Give each text field its own keyboard language on Android, iOS, Windows, macOS and Linux.",
       "discovered": true,
       "dl30": 0,
-      "likes": 0,
+      "likes": 1,
       "max_points": 160,
       "points": 160,
       "published": "2026-12-09T09:57:20.117146Z",
@@ -399,7 +399,7 @@
       "fork": false,
       "forks": 0,
       "language": "Python",
-      "pushed_at": "2026-12-10T09:47:48Z",
+      "pushed_at": "2026-12-11T05:57:08Z",
       "stars": 1
     },
     "device_finder": {
@@ -450,7 +450,7 @@
       "forks": 0,
       "language": "Dart",
       "pushed_at": "2026-12-09T21:07:22Z",
-      "stars": 0
+      "stars": 1
     },
     "generative_shader_ui": {
       "archived": false,
@@ -500,7 +500,7 @@
       "forks": 0,
       "language": "Dart",
       "pushed_at": "2026-12-09T00:17:42Z",
-      "stars": 0
+      "stars": 1
     },
     "offline-ai-with-smollm2": {
       "archived": false,
