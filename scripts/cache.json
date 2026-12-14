@@ -360,7 +360,7 @@
       "forks": 0,
       "language": "Dart",
       "pushed_at": "2026-12-08T11:41:23Z",
-      "stars": 1
+      "stars": 2
     },
     "crypto_analysis_agent": {
       "archived": false,
@@ -399,7 +399,7 @@
       "fork": false,
       "forks": 0,
       "language": "Python",
-      "pushed_at": "2026-12-13T05:59:22Z",
+      "pushed_at": "2026-12-13T21:51:38Z",
       "stars": 1
     },
     "device_finder": {
@@ -449,8 +449,8 @@
       "fork": false,
       "forks": 0,
       "language": "Dart",
-      "pushed_at": "2026-12-09T21:07:22Z",
-      "stars": 1
+      "pushed_at": "2026-12-14T13:30:24Z",
+      "stars": 2
     },
     "generative_shader_ui": {
       "archived": false,
@@ -500,7 +500,7 @@
       "forks": 0,
       "language": "Dart",
       "pushed_at": "2026-12-09T00:17:42Z",
-      "stars": 1
+      "stars": 2
     },
     "offline-ai-with-smollm2": {
       "archived": false,
