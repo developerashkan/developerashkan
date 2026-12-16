@@ -679,6 +679,16 @@ def main() -> None:
     for name, svg in out.items():
         (ASSETS / name).write_text(svg, "utf-8", newline="\n")
 
+    # lowlighter/metrics renders the isometric calendar in light colours only;
+    # derive a dark copy so it sits on GitHub's dark theme.
+    iso = ASSETS / "metrics-isocalendar.svg"
+    if iso.exists():
+        dark = iso.read_text("utf-8")
+        for a, b in (("#ebedf0", "#21262d"), ("color:#777", "color:#8b949e"), ("#0366d6", "#58a6ff"),
+                     ("#0969da", "#58a6ff")):
+            dark = dark.replace(a, b)
+        (ASSETS / "metrics-isocalendar-dark.svg").write_text(dark, "utf-8", newline="\n")
+
     # README parts that depend on live data
     featured = {p["id"] for p in CFG["packages"]}
     rows = ["", "", "| Package | What it does | Live |", "| :-- | :-- | :-- |"]

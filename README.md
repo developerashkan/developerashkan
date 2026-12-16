@@ -144,7 +144,7 @@ These days I work where mobile meets AI: **models that run on the device**, **ag
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"><img alt="GitHub and pub.dev statistics" src="assets/stats-dark.svg" width="100%"></picture>
 
 <p align="center">
-<img alt="Isometric contribution calendar for the past year, with streaks and daily average" src="assets/metrics-isocalendar.svg" width="100%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/metrics-isocalendar-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/metrics-isocalendar.svg"><img alt="Isometric contribution calendar for the past year, with streaks and daily average" src="assets/metrics-isocalendar.svg" width="70%"></picture>
 </p>
 
 <p align="center">

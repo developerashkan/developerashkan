@@ -8,6 +8,9 @@ on:
     types: [refresh-profile]
   watch: # someone starred this repo
     types: [started]
+  workflow_run: # right after the metrics calendar is rendered
+    workflows: ["Metrics calendar"]
+    types: [completed]
   push: # every push (bot commits carry [skip ci], so they never loop)
     branches: [main, master]
 
