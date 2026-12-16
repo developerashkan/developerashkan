@@ -9,6 +9,7 @@
 <a href="mailto:ashkanbhmn@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-ashkanbhmn%40gmail.com-22d3ee?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117"></a>
 <!-- auto:pub-badge --><a href="#packages"><img alt="pub.dev" src="https://img.shields.io/badge/pub.dev-13_Flutter_packages-0175c2?style=flat-square&logo=dart&logoColor=white&labelColor=0d1117"></a><!-- /auto:pub-badge -->
 <a href="https://github.com/developerashkan?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/developerashkan?style=flat-square&logo=github&label=followers&color=a78bfa&labelColor=0d1117"></a>
+<a href="https://github.com/flutter/packages/pull/12337"><img alt="Flutter contributor: flutter/packages#12337 merged" src="https://img.shields.io/badge/Flutter_contributor-flutter%2Fpackages_%2312337_merged-02569B?style=flat-square&logo=flutter&logoColor=white&labelColor=0d1117"></a>
 <a href="https://github.com/ashkanvit"><img alt="Secondary account" src="https://img.shields.io/badge/also-@ashkanvit-f472b6?style=flat-square&logo=github&logoColor=white&labelColor=0d1117"></a>
 
 <sub><a href="#now"><b>Now</b></a> &nbsp;·&nbsp; <a href="#research"><b>Research</b></a> &nbsp;·&nbsp; <a href="#packages"><b>Packages</b></a> &nbsp;·&nbsp; <a href="#projects"><b>Projects</b></a> &nbsp;·&nbsp; <a href="#stack"><b>Toolkit</b></a> &nbsp;·&nbsp; <a href="#activity"><b>Activity</b></a> &nbsp;·&nbsp; <a href="#contact"><b>Contact</b></a></sub>
@@ -22,6 +23,8 @@
 
 I'm **Ashkan**, a mobile engineer with **8+ years** shipping Flutter, Kotlin and Swift apps.
 These days I work where mobile meets AI: **models that run on the device**, **agents that act on their own**, and **interfaces that feel alive**.
+
+> **Flutter contributor:** my pull request [**flutter/packages#12337**](https://github.com/flutter/packages/pull/12337) to `go_router` (clarifies how `onEnter` and `redirect` run, with regression tests) **was merged into the official Flutter repository.**
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/now-light.svg"><img alt="What I am working on right now and my latest pub.dev releases, refreshed automatically" src="assets/now-dark.svg" width="100%"></picture>
 
