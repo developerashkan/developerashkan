@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="236" viewBox="0 0 580 236" role="img" aria-label="Portfolio: Scroll-driven flight from the galactic core to Shiraz, with a realistic shader-lit Earth."><title>Portfolio: Scroll-driven flight from the galactic core to Shiraz, with a realistic shader-lit Earth.</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+<radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#38BDF8" stop-opacity="0.1"/><stop offset="0.6" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8" stop-opacity="0"/><stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.9"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect x="1" y="1" width="578" height="234" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="580" height="236" fill="#FFFFFF"/>
+<rect width="580" height="236" fill="url(#glow)"/>
+<rect x="60" y="1" width="460" height="1.5" fill="url(#edge)"/>
+</g>
+<rect x="1" y="1" width="578" height="234" rx="20" fill="none" stroke="#E2E8F0"/>
+<rect x="28" y="28" width="52" height="52" rx="14" fill="url(#g)"/>
+<g transform="translate(40 40) scale(1.17)" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5.5"/><path d="M5.2 14.6C2.6 16.4 1.6 18 2.2 18.8c1.1 1.5 6.6-.7 12.3-4.9s9.4-8.9 8.3-10.4c-.6-.8-2.5-.4-5 .9"/></g>
+<text x="98" y="52" font-family="'JetBrains Mono','SF Mono','Cascadia Code',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace" font-size="21" font-weight="700" fill="#0F172A">Portfolio</text>
+<text x="98" y="76" font-family="'JetBrains Mono','SF Mono','Cascadia Code',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#64748B">JavaScript  ·  github.com/developerashkan</text>
+
+<text font-family="'Inter','Segoe UI Variable Display','Segoe UI',-apple-system,BlinkMacSystemFont,'SF Pro Display','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#334155"><tspan x="28" y="124">Scroll-driven flight from the galactic core to Shiraz,</tspan><tspan x="28" y="150">with a realistic shader-lit Earth.</tspan></text>
+<rect x="28.0" y="178.0" width="83.5" height="26" rx="13.0" fill="#38BDF8" fill-opacity="0.08" stroke="#E2E8F0"/><text x="69.8" y="195.3" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#334155">Three.js</text><rect x="119.5" y="178.0" width="61.2" height="26" rx="13.0" fill="#38BDF8" fill-opacity="0.08" stroke="#E2E8F0"/><text x="150.1" y="195.3" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#334155">WebGL</text><rect x="188.7" y="178.0" width="53.8" height="26" rx="13.0" fill="#38BDF8" fill-opacity="0.08" stroke="#E2E8F0"/><text x="215.6" y="195.3" text-anchor="middle" font-family="'JetBrains Mono','SF Mono','Cascadia Code',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" fill="#334155">GLSL</text>
+<text x="552" y="197" text-anchor="end" font-family="'JetBrains Mono','SF Mono','Cascadia Code',ui-monospace,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#64748B">★ 0</text>
+</svg>

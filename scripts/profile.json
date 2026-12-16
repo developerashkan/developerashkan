@@ -21,10 +21,45 @@
   "email": "ashkanbhmn@gmail.com",
   "packages": [
     {
+      "id": "foreground_task_everywhere",
+      "icon": "layers",
+      "accent": "emerald",
+      "badge": "NEW",
+      "blurb": "One foreground-task API for Android, iOS, Windows, macOS and Linux, with the open bugs fixed.",
+      "tags": [
+        "Background",
+        "5 platforms",
+        "Notifications"
+      ]
+    },
+    {
+      "id": "keyboard_locale",
+      "icon": "keyboard",
+      "accent": "violet",
+      "badge": "NEW",
+      "blurb": "Read, watch and switch the keyboard language, and give each text field its own input language.",
+      "tags": [
+        "Input",
+        "i18n",
+        "5 platforms"
+      ]
+    },
+    {
+      "id": "crawlable",
+      "icon": "spider",
+      "accent": "amber",
+      "badge": "NEW",
+      "blurb": "Makes Flutter web readable by Google, link previews and AI crawlers: real HTML for every route.",
+      "tags": [
+        "Web",
+        "SEO",
+        "Prerender"
+      ]
+    },
+    {
       "id": "generative_shader_ui",
       "icon": "sparkles",
       "accent": "violet",
-      "badge": "NEW",
       "blurb": "GPU fragment-shader widgets: liquid glass, Siri orb, particles, neon buttons and auto skeleton loaders.",
       "tags": [
         "Shaders",
@@ -75,20 +110,13 @@
         "Search",
         "RTL"
       ]
-    },
-    {
-      "id": "car_license_plate",
-      "icon": "plate",
-      "accent": "amber",
-      "blurb": "Realistic licence plates and validators for 20 countries: EU, UK, US, Japan, India, Iran…",
-      "tags": [
-        "Widget",
-        "20 countries",
-        "Validator"
-      ]
     }
   ],
   "more_packages": [
+    {
+      "id": "car_license_plate",
+      "blurb": "Realistic licence plates and validators for 20 countries: EU, UK, US, Japan, India, Iran…"
+    },
     {
       "id": "smart_refresh_token",
       "blurb": "Race-free Dio token refresh: single-flight, request replay, proactive JWT refresh"
@@ -107,6 +135,45 @@
     }
   ],
   "projects": [
+    {
+      "repo": "prophecy",
+      "title": "Prophecy",
+      "icon": "mic",
+      "accent": "rose",
+      "badge": "NEW",
+      "blurb": "Speculative voice agent: starts thinking before you finish, stops within 75 ms, speaks Persian.",
+      "tags": [
+        "Python",
+        "Local STT/TTS",
+        "LLM"
+      ]
+    },
+    {
+      "repo": "Puffkin",
+      "title": "Puffkin",
+      "icon": "hand",
+      "accent": "lime",
+      "badge": "NEW",
+      "blurb": "Point at a real object on camera and blow life into it: hand-tracked 3D, fully in the browser.",
+      "tags": [
+        "TypeScript",
+        "Hand tracking",
+        "3D"
+      ]
+    },
+    {
+      "repo": "ashkan-portfolio",
+      "title": "Portfolio",
+      "icon": "planet",
+      "accent": "sky",
+      "link": "https://developerashkan.github.io/ashkan-portfolio/",
+      "blurb": "Scroll-driven flight from the galactic core to Shiraz, with a realistic shader-lit Earth.",
+      "tags": [
+        "Three.js",
+        "WebGL",
+        "GLSL"
+      ]
+    },
     {
       "repo": "world_lens",
       "title": "World Lens",
@@ -165,44 +232,24 @@
         "Ollama",
         "Privacy"
       ]
-    },
-    {
-      "repo": "insight_radar",
-      "title": "Insight Radar",
-      "icon": "pulse",
-      "accent": "rose",
-      "blurb": "Autonomous agent that monitors trending events, verifies live sources and scores confidence.",
-      "tags": [
-        "TypeScript",
-        "Agents"
-      ]
-    },
-    {
-      "repo": "agentkit",
-      "title": "AgentKit",
-      "icon": "bot",
-      "accent": "blue",
-      "blurb": "Modular Python toolkit to build, test and deploy AI agents with plug-ins and skill orchestration.",
-      "tags": [
-        "Python",
-        "Agents",
-        "Toolkit"
-      ]
-    },
-    {
-      "repo": "gzip_chat",
-      "title": "gzip_chat",
-      "icon": "book",
-      "accent": "sky",
-      "blurb": "Zero-weight “language model”: writes Shakespeare by picking the most zlib-compressible continuation.",
-      "tags": [
-        "Flutter",
-        "zlib",
-        "Compression"
-      ]
     }
   ],
   "more_projects": [
+    {
+      "repo": "insight_radar",
+      "blurb": "Autonomous agent that monitors trending events, verifies live sources and scores confidence.",
+      "stack": "TypeScript · Agents"
+    },
+    {
+      "repo": "agentkit",
+      "blurb": "Modular Python toolkit to build, test and deploy AI agents with plug-ins and skill orchestration.",
+      "stack": "Python · Agents"
+    },
+    {
+      "repo": "gzip_chat",
+      "blurb": "Zero-weight “language model”: writes Shakespeare by picking the most zlib-compressible continuation.",
+      "stack": "Flutter · zlib"
+    },
     {
       "repo": "genui_gemini",
       "blurb": "Dynamic AI-generated UI with Google Gemini",
@@ -258,5 +305,10 @@
     ]
   ],
   "now_hide": [],
-  "not_packages": []
+  "not_packages": [],
+  "not_projects": [
+    "portfolio",
+    "deepdata",
+    "rtl-lite-cv"
+  ]
 }

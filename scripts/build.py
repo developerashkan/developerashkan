@@ -78,6 +78,12 @@ ICONS = {
     "store": '<path d="M4 9.5V19a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V9.5"/><path d="M3 9.5l1.6-5h14.8l1.6 5a2.6 2.6 0 0 1-5.1.6 2.6 2.6 0 0 1-5.8 0 2.6 2.6 0 0 1-5.8 0A2.6 2.6 0 0 1 3 9.5z"/><path d="M9.5 20v-5h5v5"/>',
     "pulse": '<path d="M3 12h4l2.5-6 5 12 2.5-6h4"/>',
     "bot": '<rect x="4.5" y="8" width="15" height="11" rx="3"/><path d="M12 4.5V8"/><circle cx="12" cy="3.8" r="1.1"/><path d="M9.3 13.2h.01M14.7 13.2h.01" stroke-width="2.8"/><path d="M2.5 12.5v2.5M21.5 12.5v2.5"/>',
+    "layers": '<path d="M12 3.5l9 4.5-9 4.5-9-4.5z"/><path d="M3 12l9 4.5 9-4.5"/><path d="M3 16l9 4.5 9-4.5"/>',
+    "keyboard": '<rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6.5 10h.01M10 10h.01M13.5 10h.01M17 10h.01M6.5 13.5h.01M17 13.5h.01" stroke-width="2.4"/><path d="M9.5 14h5"/>',
+    "spider": '<circle cx="12" cy="12.5" r="3.6"/><path d="M12 8.9V6.5M8.6 11L4 8.5M15.4 11L20 8.5M8.5 13.5H3.5M15.5 13.5h5M9.4 15.4L6 19.5M14.6 15.4L18 19.5M12 6.5L10 3.5M12 6.5l2-3"/>',
+    "mic": '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/>',
+    "hand": '<path d="M8 12.5V6a1.5 1.5 0 0 1 3 0v5.5M11 11V4.5a1.5 1.5 0 0 1 3 0V11M14 11V6a1.5 1.5 0 0 1 3 0v7.5a7 7 0 0 1-7 7H9.5a5 5 0 0 1-4-2l-2.7-3.6a1.5 1.5 0 0 1 2.3-1.9L8 15"/>',
+    "planet": '<circle cx="12" cy="12" r="5.5"/><path d="M5.2 14.6C2.6 16.4 1.6 18 2.2 18.8c1.1 1.5 6.6-.7 12.3-4.9s9.4-8.9 8.3-10.4c-.6-.8-2.5-.4-5 .9"/>',
 }
 
 
@@ -668,7 +674,7 @@ def main() -> None:
             st = f"★ {r.get('stars', 0)}"
             out[f"proj-{p['repo']}-{t}.svg"] = card(
                 t, title=p["title"], subtitle=f"{r.get('language') or 'Code'}  ·  github.com/{CFG['user']}",
-                blurb=p["blurb"], tags=p["tags"], icon=p["icon"], accent=p["accent"], stats=st)
+                blurb=p["blurb"], tags=p["tags"], icon=p["icon"], accent=p["accent"], stats=st, badge=p.get("badge"))
 
     for name, svg in out.items():
         (ASSETS / name).write_text(svg, "utf-8", newline="\n")
@@ -684,7 +690,40 @@ def main() -> None:
                     f"![version](https://img.shields.io/pub/v/{pid}?style=flat-square&label=&color=22d3ee&labelColor=0d1117) "
                     f"![points](https://img.shields.io/pub/points/{pid}?style=flat-square&label=pts&color=a78bfa&labelColor=0d1117) |")
     more = len(pkg_ids) - len(featured)
+
+    def card_links(kind: str, items: list[dict]) -> str:
+        lines = [""]
+        for p in items:
+            key = p["id"] if kind == "pkg" else p["repo"]
+            url = (f"https://pub.dev/packages/{key}" if kind == "pkg"
+                   else p.get("link") or f"https://github.com/{CFG['user']}/{key}")
+            alt = x(f"{p.get('title', key)}: {p['blurb']}")
+            lines.append("".join(
+                f'<a href="{url}#gh-{t}-mode-only"><img alt="{alt}" src="assets/{kind}-{key}-{t}.svg" width="49%"></a>'
+                for t in ("dark", "light")))
+        return "\n".join(lines) + "\n"
+
+    # "More projects": the curated list first, then every other public repo,
+    # so a new repository shows up here on the next run without edits.
+    curated = CFG["more_projects"]
+    listed = ({p["repo"] for p in CFG["projects"]} | {p["repo"] for p in curated}
+              | set(pkg_ids) | set(CFG.get("not_projects", [])) | {CFG["user"]})
+    # most stars first, most recently pushed breaking ties
+    extra = sorted(((k, v) for k, v in own.items()
+                    if k not in listed and not v.get("archived") and v.get("description")),
+                   key=lambda kv: kv[1].get("pushed_at", ""), reverse=True)
+    extra.sort(key=lambda kv: -kv[1].get("stars", 0))
+    prow = ["", "", "| Project | What it does | Stack |", "| :-- | :-- | :-- |"]
+    for p in curated:
+        prow.append(f"| [**{p['repo']}**](https://github.com/{CFG['user']}/{p['repo']}) | {p['blurb']} | `{p['stack']}` |")
+    for k, v in extra:
+        prow.append(f"| [**{k}**](https://github.com/{CFG['user']}/{k}) | {_clip(v['description'], 90)} | `{v.get('language') or 'Code'}` |")
+
     update_readme({
+        "pkg-cards": card_links("pkg", CFG["packages"]),
+        "proj-cards": card_links("proj", CFG["projects"]),
+        "more-projects-summary": f"<summary><b>+ {len(curated) + len(extra)} more projects</b></summary>",
+        "more-projects": "\n".join(prow) + "\n\n",
         "pub-badge": f'<a href="#packages"><img alt="pub.dev" src="https://img.shields.io/badge/pub.dev-{stats["packages"]}_Flutter_packages-0175c2?style=flat-square&logo=dart&logoColor=white&labelColor=0d1117"></a>',
         "more-packages-summary": f"<summary><b>+ {more} more packages</b></summary>",
         "more-packages": "\n".join(rows) + "\n\n",

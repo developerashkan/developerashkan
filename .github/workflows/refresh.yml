@@ -8,11 +8,8 @@ on:
     types: [refresh-profile]
   watch: # someone starred this repo
     types: [started]
-  push:
+  push: # every push (bot commits carry [skip ci], so they never loop)
     branches: [main, master]
-    paths:
-      - "scripts/**"
-      - ".github/workflows/refresh.yml"
 
 permissions:
   contents: write
@@ -24,6 +21,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
