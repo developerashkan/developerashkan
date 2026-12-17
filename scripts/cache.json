@@ -63,7 +63,7 @@
     "foreground_task_everywhere": {
       "description": "One foreground task API for Android, iOS, Windows, macOS and Linux. The flutter_foreground_task API, with its open Android, iOS and notification bugs fixed and support for always-connected apps.",
       "discovered": true,
-      "dl30": 338,
+      "dl30": 384,
       "likes": 2,
       "max_points": 160,
       "points": 140,
@@ -103,7 +103,7 @@
     "performance_list_view": {
       "description": "Fast Flutter list, grid and masonry with pagination that never gets stuck, pull-to-refresh, sticky headers, skeletons, scroll-to-index and an AI chat streaming view.",
       "discovered": false,
-      "dl30": 87,
+      "dl30": 83,
       "likes": 3,
       "max_points": 160,
       "points": 150,
@@ -399,7 +399,7 @@
       "fork": false,
       "forks": 0,
       "language": "Python",
-      "pushed_at": "2026-12-16T17:22:02Z",
+      "pushed_at": "2026-12-17T00:15:21Z",
       "stars": 1
     },
     "device_finder": {
