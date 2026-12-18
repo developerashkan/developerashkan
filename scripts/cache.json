@@ -43,7 +43,7 @@
     "crawlable": {
       "description": "Make Flutter web apps readable by Google, social link previews and AI crawlers. Prerenders every route to real semantic HTML from your app's own semantics tree, with meta tags, Open Graph, JSON-LD and a sitemap.",
       "discovered": true,
-      "dl30": 280,
+      "dl30": 282,
       "likes": 1,
       "max_points": 160,
       "points": 150,
@@ -66,7 +66,7 @@
       "dl30": 398,
       "likes": 2,
       "max_points": 160,
-      "points": 0,
+      "points": 150,
       "published": "2026-12-18T14:36:06.774584Z",
       "version": "0.5.1"
     },
@@ -399,7 +399,7 @@
       "fork": false,
       "forks": 0,
       "language": "Python",
-      "pushed_at": "2026-12-18T09:46:21Z",
+      "pushed_at": "2026-12-18T17:44:38Z",
       "stars": 1
     },
     "device_finder": {
