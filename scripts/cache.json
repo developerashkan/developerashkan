@@ -13,7 +13,7 @@
     "app_bar_search": {
       "description": "A beautiful Flutter app bar with built-in search: six modern designs (pill, glass, gradient, floating, spotlight), ten animations, keyboard shortcuts, RTL, responsive and accessible.",
       "discovered": false,
-      "dl30": 310,
+      "dl30": 321,
       "likes": 4,
       "max_points": 160,
       "points": 140,
@@ -23,7 +23,7 @@
     "azure_speech_recognition_services": {
       "description": "Azure AI Speech speech-to-text for Flutter: streaming partial and final results, continuous recognition, language auto-detect, phrase lists, word timestamps, diarization, pronunciation assessment and token auth. Android, iOS and web.",
       "discovered": false,
-      "dl30": 247,
+      "dl30": 250,
       "likes": 1,
       "max_points": 160,
       "points": 140,
@@ -33,7 +33,7 @@
     "car_license_plate": {
       "description": "Realistic, scalable licence plate widgets and validators for 20 countries: Iran, EU, UK, USA, Japan, China, India, Brazil and more.",
       "discovered": false,
-      "dl30": 300,
+      "dl30": 313,
       "likes": 7,
       "max_points": 160,
       "points": 150,
@@ -43,7 +43,7 @@
     "crawlable": {
       "description": "Make Flutter web apps readable by Google, social link previews and AI crawlers. Prerenders every route to real semantic HTML from your app's own semantics tree, with meta tags, Open Graph, JSON-LD and a sitemap.",
       "discovered": true,
-      "dl30": 296,
+      "dl30": 298,
       "likes": 1,
       "max_points": 160,
       "points": 150,
@@ -53,7 +53,7 @@
     "device_finder": {
       "description": "Offline Bluetooth device finding for Flutter: a pure-Dart Kalman-filtered RSSI engine with per-observer trilateration, plus a holographic, orbitable 3D radar widget. Pair with device_finder_ble for capture.",
       "discovered": false,
-      "dl30": 144,
+      "dl30": 150,
       "likes": 1,
       "max_points": 160,
       "points": 140,
@@ -63,7 +63,7 @@
     "foreground_task_everywhere": {
       "description": "Run Dart code in the background on Android, iOS, web, Windows, macOS and Linux. The flutter_foreground_task API with its bugs fixed.",
       "discovered": true,
-      "dl30": 562,
+      "dl30": 575,
       "likes": 2,
       "max_points": 160,
       "points": 160,
@@ -399,7 +399,7 @@
       "fork": false,
       "forks": 0,
       "language": "Python",
-      "pushed_at": "2026-12-23T06:32:33Z",
+      "pushed_at": "2026-12-23T10:18:37Z",
       "stars": 1
     },
     "device_finder": {
