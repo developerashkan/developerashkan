@@ -66,9 +66,9 @@
       "dl30": 562,
       "likes": 2,
       "max_points": 160,
-      "points": 150,
-      "published": "2026-12-18T14:36:06.774584Z",
-      "version": "0.5.1"
+      "points": 160,
+      "published": "2026-12-23T08:14:27.721365Z",
+      "version": "0.5.2"
     },
     "generative_shader_ui": {
       "description": "GPU shader widgets: auto skeleton loader, liquid glass, particles, Siri orb and waves, neon buttons, ripples, reveal transitions. No GLSL needed.",
@@ -399,7 +399,7 @@
       "fork": false,
       "forks": 0,
       "language": "Python",
-      "pushed_at": "2026-12-23T06:32:14Z",
+      "pushed_at": "2026-12-23T06:32:33Z",
       "stars": 1
     },
     "device_finder": {
