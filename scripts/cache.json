@@ -23,7 +23,7 @@
     "azure_speech_recognition_services": {
       "description": "Azure AI Speech speech-to-text for Flutter: streaming partial and final results, continuous recognition, language auto-detect, phrase lists, word timestamps, diarization, pronunciation assessment and token auth. Android, iOS and web.",
       "discovered": false,
-      "dl30": 288,
+      "dl30": 279,
       "likes": 1,
       "max_points": 160,
       "points": 140,
@@ -43,7 +43,7 @@
     "crawlable": {
       "description": "Make Flutter web apps readable by Google, social link previews and AI crawlers. Prerenders every route to real semantic HTML from your app's own semantics tree, with meta tags, Open Graph, JSON-LD and a sitemap.",
       "discovered": true,
-      "dl30": 300,
+      "dl30": 302,
       "likes": 1,
       "max_points": 160,
       "points": 150,
@@ -53,7 +53,7 @@
     "device_finder": {
       "description": "Offline Bluetooth device finding for Flutter: a pure-Dart Kalman-filtered RSSI engine with per-observer trilateration, plus a holographic, orbitable 3D radar widget. Pair with device_finder_ble for capture.",
       "discovered": false,
-      "dl30": 142,
+      "dl30": 135,
       "likes": 1,
       "max_points": 160,
       "points": 140,
@@ -63,7 +63,7 @@
     "foreground_task_everywhere": {
       "description": "Run Dart code in the background on Android, iOS, web, Windows, macOS and Linux. The flutter_foreground_task API with its bugs fixed.",
       "discovered": true,
-      "dl30": 686,
+      "dl30": 702,
       "likes": 2,
       "max_points": 160,
       "points": 160,
@@ -73,7 +73,7 @@
     "generative_shader_ui": {
       "description": "GPU shader widgets: auto skeleton loader, liquid glass, particles, Siri orb and waves, neon buttons, ripples, reveal transitions. No GLSL needed.",
       "discovered": false,
-      "dl30": 122,
+      "dl30": 123,
       "likes": 2,
       "max_points": 160,
       "points": 150,
@@ -83,7 +83,7 @@
     "keyboard_locale": {
       "description": "Read, watch and switch the keyboard (input) language from Flutter. Give each text field its own keyboard language on Android, iOS, Windows, macOS and Linux.",
       "discovered": true,
-      "dl30": 217,
+      "dl30": 218,
       "likes": 1,
       "max_points": 160,
       "points": 160,
@@ -93,7 +93,7 @@
     "ollama_easy": {
       "description": "Complete Ollama client for Dart and Flutter: streaming chat, tool-calling loops, structured outputs, thinking, vision, embeddings, model management, cancel tokens, retries.",
       "discovered": false,
-      "dl30": 71,
+      "dl30": 72,
       "likes": 1,
       "max_points": 160,
       "points": 160,
@@ -103,7 +103,7 @@
     "performance_list_view": {
       "description": "Fast Flutter list, grid and masonry with pagination that never gets stuck, pull-to-refresh, sticky headers, skeletons, scroll-to-index and an AI chat streaming view.",
       "discovered": false,
-      "dl30": 90,
+      "dl30": 91,
       "likes": 3,
       "max_points": 160,
       "points": 150,
@@ -113,7 +113,7 @@
     "rehoboam_neural_ui": {
       "description": "AI-native Flutter UI. Liquid-glass orb, voice and chat widgets, the Rehoboam HUD and 3D globe, plus an agent for Claude, Gemini, OpenAI, Genkit and any LLM.",
       "discovered": false,
-      "dl30": 310,
+      "dl30": 312,
       "likes": 3,
       "max_points": 160,
       "points": 150,
@@ -123,7 +123,7 @@
     "smart_progress_circle": {
       "description": "SmartProgressCircle is a customizable Flutter widget for displaying dynamic circular progress. Ideal for real-time updates in apps like fitness trackers and dashboards.",
       "discovered": false,
-      "dl30": 143,
+      "dl30": 145,
       "likes": 3,
       "max_points": 160,
       "points": 120,
@@ -133,7 +133,7 @@
     "smart_refresh_token": {
       "description": "Race-free automatic access/refresh token handling for Dio. Single-flight refresh, request replay, proactive JWT expiry refresh, logout-safe, and pluggable secure storage on every platform.",
       "discovered": false,
-      "dl30": 129,
+      "dl30": 132,
       "likes": 2,
       "max_points": 160,
       "points": 150,
@@ -399,7 +399,7 @@
       "fork": false,
       "forks": 0,
       "language": "Python",
-      "pushed_at": "2026-12-26T10:13:00Z",
+      "pushed_at": "2026-12-26T17:43:20Z",
       "stars": 1
     },
     "device_finder": {
