@@ -7,7 +7,7 @@
 <br>
 
 <a href="mailto:ashkanbhmn@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-ashkanbhmn%40gmail.com-22d3ee?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117"></a>
-<!-- auto:pub-badge --><a href="#packages"><img alt="pub.dev" src="https://img.shields.io/badge/pub.dev-13_Flutter_packages-0175c2?style=flat-square&logo=dart&logoColor=white&labelColor=0d1117"></a><!-- /auto:pub-badge -->
+<!-- auto:pub-badge --><a href="#packages"><img alt="pub.dev" src="https://img.shields.io/badge/pub.dev-14_Flutter_packages-0175c2?style=flat-square&logo=dart&logoColor=white&labelColor=0d1117"></a><!-- /auto:pub-badge -->
 <a href="https://github.com/developerashkan?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/developerashkan?style=flat-square&logo=github&label=followers&color=a78bfa&labelColor=0d1117"></a>
 <a href="https://github.com/flutter/packages/pull/12337"><img alt="Flutter contributor: flutter/packages#12337 merged" src="https://img.shields.io/badge/Flutter_contributor-flutter%2Fpackages_%2312337_merged-02569B?style=flat-square&logo=flutter&logoColor=white&labelColor=0d1117"></a>
 <a href="https://github.com/ashkanvit"><img alt="Secondary account" src="https://img.shields.io/badge/also-@ashkanvit-f472b6?style=flat-square&logo=github&logoColor=white&labelColor=0d1117"></a>
@@ -58,7 +58,7 @@ These days I work where mobile meets AI: **models that run on the device**, **ag
 </div>
 
 <details>
-<!-- auto:more-packages-summary --><summary><b>+ 5 more packages</b></summary><!-- /auto:more-packages-summary -->
+<!-- auto:more-packages-summary --><summary><b>+ 6 more packages</b></summary><!-- /auto:more-packages-summary -->
 <br>
 <!-- auto:more-packages -->
 
@@ -69,6 +69,7 @@ These days I work where mobile meets AI: **models that run on the device**, **ag
 | [`performance_list_view`](https://pub.dev/packages/performance_list_view) | Fast lists, grids and masonry with pagination that never gets stuck, plus an AI chat view | ![version](https://img.shields.io/pub/v/performance_list_view?style=flat-square&label=&color=22d3ee&labelColor=0d1117) ![points](https://img.shields.io/pub/points/performance_list_view?style=flat-square&label=pts&color=a78bfa&labelColor=0d1117) |
 | [`azure_speech_recognition_services`](https://pub.dev/packages/azure_speech_recognition_services) | Azure speech-to-text: streaming results, auto language detect, diarization | ![version](https://img.shields.io/pub/v/azure_speech_recognition_services?style=flat-square&label=&color=22d3ee&labelColor=0d1117) ![points](https://img.shields.io/pub/points/azure_speech_recognition_services?style=flat-square&label=pts&color=a78bfa&labelColor=0d1117) |
 | [`smart_progress_circle`](https://pub.dev/packages/smart_progress_circle) | Customisable, gesture-driven circular progress | ![version](https://img.shields.io/pub/v/smart_progress_circle?style=flat-square&label=&color=22d3ee&labelColor=0d1117) ![points](https://img.shields.io/pub/points/smart_progress_circle?style=flat-square&label=pts&color=a78bfa&labelColor=0d1117) |
+| [`flutter_tinyasr`](https://pub.dev/packages/flutter_tinyasr) | Offline speech to text for Flutter in 73 languages. Microphone, model downloads and audio… | ![version](https://img.shields.io/pub/v/flutter_tinyasr?style=flat-square&label=&color=22d3ee&labelColor=0d1117) ![points](https://img.shields.io/pub/points/flutter_tinyasr?style=flat-square&label=pts&color=a78bfa&labelColor=0d1117) |
 
 <!-- /auto:more-packages -->
 </details>

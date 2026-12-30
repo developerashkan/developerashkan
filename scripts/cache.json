@@ -3,7 +3,6 @@
     "Chat-GPT-Flutter",
     "DALL-E-Flutter",
     "ai_credit_card",
-    "flutter_tinyasr",
     "genui_gemini",
     "gzip_chat",
     "offline-ai-with-smollm2",
@@ -60,6 +59,16 @@
       "points": 140,
       "published": "2026-11-09T21:29:29.391219Z",
       "version": "0.2.0"
+    },
+    "flutter_tinyasr": {
+      "description": "Offline speech to text for Flutter in 73 languages. Microphone, model downloads and audio files included. Built on tinyasr.",
+      "discovered": true,
+      "dl30": 0,
+      "likes": 0,
+      "max_points": 160,
+      "points": 160,
+      "published": "2026-12-30T06:49:33.800589Z",
+      "version": "0.1.0"
     },
     "foreground_task_everywhere": {
       "description": "Run Dart code in the background on Android, iOS, web, Windows, macOS and Linux. The flutter_foreground_task API with its bugs fixed.",
@@ -400,7 +409,7 @@
       "fork": false,
       "forks": 0,
       "language": "Python",
-      "pushed_at": "2026-12-29T23:44:42Z",
+      "pushed_at": "2026-12-30T07:14:49Z",
       "stars": 1
     },
     "device_finder": {
@@ -450,7 +459,7 @@
       "fork": false,
       "forks": 0,
       "language": "Dart",
-      "pushed_at": "2026-12-30T06:26:37Z",
+      "pushed_at": "2026-12-30T06:42:53Z",
       "stars": 0
     },
     "foreground_task_everywhere": {
